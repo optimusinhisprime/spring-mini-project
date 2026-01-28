@@ -1,4 +1,11 @@
 package com.example.springminiproject.model;
 
-public class PostResponse {
-}
+public record PostResponse (
+    Long id,
+    Long userId,
+    String title,
+    String body
+){}
+
+
+

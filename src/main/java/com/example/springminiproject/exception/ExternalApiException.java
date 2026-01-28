@@ -1,4 +1,7 @@
 package com.example.springminiproject.exception;
 
-public class ExternalApiException {
+public class ExternalApiException extends RuntimeException {
+    public ExternalApiException(String message, Throwable cause){
+        super(message, cause);
+    }
 }

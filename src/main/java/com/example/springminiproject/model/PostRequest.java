@@ -1,4 +1,7 @@
 package com.example.springminiproject.model;
 
-public class PostRequest {
-}
+public record PostRequest (
+        Long userId,
+        String title,
+        String body
+){}

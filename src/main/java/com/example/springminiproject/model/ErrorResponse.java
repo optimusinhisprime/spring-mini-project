@@ -1,4 +1,9 @@
-package com.example.springminiproject.exception;
+package com.example.springminiproject.model;
 
-public class ErrorResponse {
-}
+import java.time.Instant;
+
+public record ErrorResponse(
+        String error,
+        int status,
+        Instant timestamp
+) {}
